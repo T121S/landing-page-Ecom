@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://omnistock-landing.vercel.app/sitemap.xml
